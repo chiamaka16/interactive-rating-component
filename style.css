@@ -1,0 +1,133 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 400;
+  background-color: hsl(216, 12%, 8%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 90%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  color: hsl(0, 100%, 100%);
+  background-color: hsl(213, 19%, 18%);
+  border-radius: 24px;
+  padding: 30px;
+}
+
+.star {
+  background-color: hsl(216, 12%, 8%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+p {
+  color: hsl(217, 12%, 63%);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.rating-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.rating-btn {
+  background-color: hsl(216, 12%, 8%);
+  color: hsl(217, 12%, 63%);
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  
+}
+
+.rating-btn:hover {
+     background-color: hsl(25, 97%, 53%);
+  /* background-color: hsl(217, 12%, 63%); */
+  color: hsl(0, 100%, 100%);
+}
+
+
+.rating-btn.selected {
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(0, 100%, 100%);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 50px;
+  border: none;
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(0, 100%, 100%);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(25, 97%, 53%);
+}
+
+#thank-state {
+  text-align: center;
+  display: none;
+}
+
+#thank-state img {
+  margin-bottom: 1.5rem;
+}
+
+#selected-badge {
+  display: inline-block;
+  background-color: hsl(216, 12%, 8%);
+  color: hsl(25, 97%, 53%);
+  border-radius: 50px;
+  padding: 0.35rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+#thank-state h1 {
+  margin-bottom: 0.75rem;
+}
+
+.challenge {
+  margin-top: 1.5rem;
+  font-size: 0.6875rem;
+  text-align: center;
+  color: hsl(217, 12%, 63%);
+}
+
+.challenge a {
+  color: hsl(228, 45%, 44%);
+}
